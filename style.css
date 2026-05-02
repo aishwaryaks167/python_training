@@ -1,0 +1,11 @@
+*{
+    padding:15px;
+    margin: 15px;
+    font-family: 'segoe ui', Tahoma,geneva,verdana,sans-serif;
+    box-sizing:boarder-box
+}
+
+
+body {
+    background:linear-gradient(135deg,#0288D1,#536DFE);
+}
